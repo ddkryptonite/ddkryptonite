@@ -30,15 +30,21 @@ An exploration of rainwater harvesting, crop yield, water use and profitability 
 
 ## Tools and skills
 
-**AI and machine learning:** Reusable AI skills, workflow automation, predictive modeling and scikit learn.
+### AI and Machine Learning
 
-**Data analysis:** Python, SQL, pandas, NumPy, SciPy and Excel.
+![AI Skills](https://img.shields.io/badge/AI%20Skills-7C3AED?style=for-the-badge) ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white) ![scikit learn](https://img.shields.io/badge/scikit%20learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![Workflow Automation](https://img.shields.io/badge/Workflow%20Automation-0D9488?style=for-the-badge)
 
-**Visualization and BI:** Power BI, Tableau and Plotly.
+### Data Analytics and BI
 
-**Data engineering:** AWS Glue, PySpark, Amazon S3, DynamoDB and BigQuery.
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge) ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
 
-**Databases:** SQL Server, MySQL, PostgreSQL and SQLite.
+### Data Engineering
+
+![AWS Glue](https://img.shields.io/badge/AWS%20Glue-FF9900?style=for-the-badge) ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white) ![Amazon S3](https://img.shields.io/badge/Amazon%20S3-569A31?style=for-the-badge) ![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge) ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white) ![Zapier](https://img.shields.io/badge/Zapier-FF4F00?style=for-the-badge&logo=zapier&logoColor=white)
+
+### Databases
+
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
 ## Current focus
 
