@@ -13,14 +13,16 @@ Reusable AI skills for data and BI work. Data Model Explorer turns datasets and 
 
 [Preview and instructions](https://dataenginesconsult.com/data-model-explorer)
 
-### [MarketSense AI](https://github.com/ddkryptonite/MarketSense-AI-Automated-Executive-Intelligence-Pipeline)
-A data engineering pipeline that transforms market data into executive narratives and automates reporting with Python, BigQuery and Zapier.
+### [Python, BigQuery, Zapier, Gemini and Looker Studio](https://github.com/ddkryptonite/python-bigquery-zapier-gemini-looker)
+A data engineering pipeline that transforms market data into executive narratives and automates reporting with Python, BigQuery, Zapier, Gemini and Looker Studio.
 
 ### [AfriCredit AI](https://github.com/ddkryptonite/-africredit-ai)
 A Streamlit application exploring credit scoring, risk assessment and loan approval predictions for people without traditional banking histories.
 
-### [Cryptocurrency ETL Pipeline](https://github.com/ddkryptonite/aws-glue-pyspark-crypto-etl)
-An automated AWS Glue pipeline that extracts cryptocurrency market data, transforms it with PySpark, and loads it into Amazon S3 and DynamoDB.
+### [Python API, Supabase and Metabase](https://github.com/ddkryptonite/python-api-supabase-metabase)
+A Python API pipeline that preserves market data snapshots in Supabase PostgreSQL and supports interactive Metabase dashboards for current values and historical trends.
+
+[AWS Glue, PySpark, S3 and DynamoDB pipeline](https://github.com/ddkryptonite/aws-glue-pyspark-s3-dynamodb) explores the same market data domain through an AWS architecture.
 
 ### [Financial Analysis and Prediction](https://github.com/ddkryptonite/Financial-Analysis-Prediction)
 An analysis of pharmaceutical business performance, financial KPIs and revenue trends using Python.
